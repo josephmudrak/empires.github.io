@@ -955,6 +955,15 @@ export const heroes = [
   createHero("Nightshade", "Classic", "Ranger", 1, "Dark", 4, false),
   createHero("Nordri", "Jotunheim", "Barbarian", 3, "Ice", 3, false),
   createHero(
+    "Nordri (Toon Dwarf of Jotunheim)",
+    "Jotunheim",
+    "Barbarian",
+    3,
+    "Ice",
+    3,
+    true,
+  ),
+  createHero(
     "Nordri (Dwarf Explorer of Jotunheim)",
     "Jotunheim",
     "Monk",
