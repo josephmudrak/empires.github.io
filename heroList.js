@@ -481,6 +481,16 @@ export const heroes = [
     2,
     true,
   ),
+  createHero("Gobbler", "Lagoon", "Druid", 4, "Nature", 3, false),
+  createHero(
+    "Gobbler (World Heavyweight Champion)",
+    "Lagoon",
+    "Paladin",
+    4,
+    "Nature",
+    3,
+    true
+  ),
   createHero("Goopy", "Morlovia", "Barbarian", 3, "Nature", 3, false),
   createHero("Gormek", "Classic", "Barbarian", 4, "Fire", 3, false),
   createHero("Gramps", "Underwild", "Cleric", 3, "Nature", 2, false),
