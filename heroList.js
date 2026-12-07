@@ -717,6 +717,7 @@ export const heroes = [
   createHero("Julius", "Classic", "Fighter", 2, "Dark", 4, false),
   createHero("Junaid", "Moon", "Fighter", 4, "Fire", 4, false),
   createHero("Junaid (Sworn Champion)", "Moon", "Paladin", 4, "Fire", 4, true),
+  createHero("Justice", "Classic", "Paladin", 5, "Holy", 2, false),
   createHero("Kailani", "Classic", "Cleric", 3, "Holy", 2, false),
   createHero("Kal\u00f8", "Gargoyle", "Sorcerer", 4, "Nature", 1, false),
   createHero("Karil", "Classic", "Barbarian", 3, "Ice", 3, false),
