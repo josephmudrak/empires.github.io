@@ -555,6 +555,7 @@ export const heroes = [
   createHero("Grimm (Dark Toon)", "Classic", "Barbarian", 4, "Ice", 3, true),
   createHero("Grimm (Dark Messenger)", "Classic", "Ranger", 4, "Ice", 3, true),
   createHero("Grimm (Heir of Evil)", "Classic", "Rogue", 4, "Ice", 3, true),
+  createHero("Guardian Bat", "Guardian", "Wizard", 3, "Dark", 3, false),
   createHero("Gunnar", "Classic", "Paladin", 3, "Ice", 2, false),
   createHero("Gunnar (Glass Knight)", "Classic", "Paladin", 3, "Ice", 2, true),
   createHero("Gunnar (Toon Knight)", "Classic", "Paladin", 3, "Ice", 2, true),
